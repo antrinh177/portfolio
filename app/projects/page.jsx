@@ -17,7 +17,7 @@ const projects = [
     id: 1,
     category: "frontend",
     title: "WhatToEat",
-    description: "This app helps users decide what to eat either randomly or by searching with ingredients. Users can view nutrition details, cooking instructions, and save favorite dishes. The saved list enables easy meal tracking with an option to mark dishes as done. Powered by the Spoonacular API, it provides users a seamless meal exploration experience.",
+    description: "WhatToEat is a front-end web application built with Next.js, React, and powered by the Spoonacular API. It simplifies meal planning by helping users discover recipes either randomly or through intelligent ingredient-based searching.",
     image: "/assets/work/whattoeat.png",
     link: "https://whattoeat-3l7j.vercel.app/",
     github: "https://github.com/antrinh177/whattoeat",
@@ -25,18 +25,18 @@ const projects = [
   },
   {
     id: 2,
-    category: "frontend",
-    title: "Portfolio",
-    description: "A personal portfolio highlights my projects, skills, and background with smooth animations and a clean, responsive design.",
-    image: "/assets/work/portfolio.png",
-    link: "https://portfolio-delta-weld-16.vercel.app/",
-    github: "https://github.com/antrinh177/portfolio",
-    tech: ["Next.js", "React", "Tailwind CSS", "Framer Motion", "Shadcn UI"]
+    category: "Full-stack",
+    title: "InterviewPrep",
+    description: "InterviewPrep is a full-stack web application that helps technology job seekers practice interview questions by category and difficulty, receive grading, and track their progress. Techniques used include JWT-based authentication with OTP verification, RESTful API architecture, and role-based access control.",
+    image: "/assets/work/interviewprep.png",
+    link: "https://interview-prep-sigma-silk.vercel.app/",
+    github: "https://github.com/antrinh177/InterviewPrep.git",
+    tech: ["React", "Node.js", "Express", "MongoDB", "JSON Web Token"]
   }
 ]
 
 // categories
-const categories = ["frontend"] ;
+const categories = ["frontend", "Full-stack"];
 
 const Projects = () => {
   return (
